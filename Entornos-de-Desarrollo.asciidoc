@@ -1,5 +1,5 @@
-. 1. Desarrollo de Software
-. 2. Instalación y uso de entornos de desarrollo 
+. Desarrollo de Software
+. Instalación y uso de entornos de desarrollo 
 . Diseño y Realización de Pruebas
 . Optimización y Documentación
 . UML (Unified Modeling Language)
